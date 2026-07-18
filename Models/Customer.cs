@@ -1,0 +1,22 @@
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace P02_SalesDatabase.Models
+{
+    public class Customer
+    {
+        public int CustomerId { get; set; }
+
+        [MaxLength(100)]
+        public string Name { get; set; }
+
+
+        [MaxLength(80)]
+        public string Email { get; set; }
+
+
+        public string CreaditCardNumber { get; set; }
+
+
+        public ICollection<Sale> Sales { get; set; }
+    }
+}
